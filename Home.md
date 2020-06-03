@@ -1,47 +1,47 @@
 {| class="wikitable"
-! References !! Contents !! Reference Materials !! Type of content !! Cost !! Length (In Minutes)
+! Reference Materials
 |-
-| Foundations (1 day) || Concepts to support the Learning Map & Understand the Fundamentals || Data Structure-Linked Link || Reading/ Web || Free || 
+| Data Structure-Linked Link
 |-
-|  ||  || Data Structure-Binary Search tree || Reading/ Web || Free || 
+| Data Structure-Binary Search tree
 |-
-|  ||  || Data Structure- Directed Acyclic Graph || Reading/ Web || Free || 
+| Data Structure- Directed Acyclic Graph
 |-
-|  ||  || Cryptography-Public and Private Key || Reading/ Web || Free || 
+| Cryptography-Public and Private Key
 |-
-|  ||  || Cryptographic Hash Function || Reading/ Web || Free || 
+| Cryptographic Hash Function
 |-
-|  ||  || Distributed Systems || Reading/ Web || Free || 
+| Distributed Systems
 |-
-|  ||  || Consensus- Consistency || Reading/ Web || Free || 
+| Consensus- Consistency
 |-
-|  ||  || Consensus  || Reading/ Web || Free || 
+| Consensus 
 |-
-|  ||  || Consensus - Fault Tolerant || Reading/ Web || Free || 
+| Consensus - Fault Tolerant
 |-
-|  ||  || Consensus - Byzantine Fault Tolerant Consensus || Reading/ Web || Free || 
+| Consensus - Byzantine Fault Tolerant Consensus
 |-
-|  ||  || Consensus- PBFT || Reading/ Web || Free || 
+| Consensus- PBFT
 |-
-|  ||  || Merkle Tree || Reading/ Web || Free || 
+| Merkle Tree
 |-
-|  ||  || Networking || Reading/ Web || Free || 
+| Networking
 |-
-|  ||  || TCP Vs UDP || Reading/ Web || Free || 
+| TCP Vs UDP
 |-
-|  ||  || Packet Model-IP Packets || Reading/ Web || Free || 
+| Packet Model-IP Packets
 |-
-|  ||  || Internet Routing || Reading/ Web || Free || 
+| Internet Routing
 |-
-|  ||  || P2P Network Design || Reading/ Web || Free || 
+| P2P Network Design
 |-
-|  ||  || Blockchain Implementations || Reading/ Web || Free || 
+| Blockchain Implementations
 |-
-|  ||  || Bitcoin Whitepaper || Reading/ Web || Free || 
+| Bitcoin Whitepaper
 |-
-|  ||  || How Bitcoin and other Cryptocurrencies work || You Tube || Free || 
+| How Bitcoin and other Cryptocurrencies work
 |-
-|  ||  || Foundations - Cryptography (1) || You Tube || Free || 
+| Foundations - Cryptography (1)
 |-
-|  ||  || Foundations - Cryptography (2) || Reading/ Web || Free || 
+| Foundations - Cryptography (2)
 |}
